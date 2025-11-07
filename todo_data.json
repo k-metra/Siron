@@ -1,0 +1,42 @@
+{
+  "boards": {
+    "fae09ce7-b186-49d0-904a-244fd8393d2f": {
+      "id": "fae09ce7-b186-49d0-904a-244fd8393d2f",
+      "name": "Hello",
+      "tasks": [
+        {
+          "id": "e8a5edd4-388b-48d5-ae49-5394e20607e1",
+          "title": "Help me",
+          "description": "Hel",
+          "priority": "Lowest",
+          "status": "To Do",
+          "created_at": "2025-11-07T14:08:45.535197",
+          "updated_at": "2025-11-07T14:09:02.011515",
+          "archived": false
+        }
+      ],
+      "created_at": "2025-11-07T14:08:15.394274",
+      "updated_at": "2025-11-07T14:12:44.306582",
+      "archived": true
+    },
+    "fdffedd2-08c4-4187-a6dc-e4bc49dfaa58": {
+      "id": "fdffedd2-08c4-4187-a6dc-e4bc49dfaa58",
+      "name": "Python Programming",
+      "tasks": [
+        {
+          "id": "9437f506-94a3-4803-b061-b936a7993239",
+          "title": "Create module 'console_utlis.py'",
+          "description": "",
+          "priority": "High",
+          "status": "To Do",
+          "created_at": "2025-11-07T14:12:01.098126",
+          "updated_at": "2025-11-07T14:12:23.706738",
+          "archived": true
+        }
+      ],
+      "created_at": "2025-11-07T14:11:45.959255",
+      "updated_at": "2025-11-07T14:12:01.098151",
+      "archived": false
+    }
+  }
+}

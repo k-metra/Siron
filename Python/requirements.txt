@@ -1,0 +1,14 @@
+# To-Do Console Requirements
+# No external dependencies required - uses only Python standard library
+
+# Optional: For better cross-platform color support, you can install colorama
+# colorama>=0.4.0
+
+# The application is designed to work with Python 3.6+ and uses only built-in modules:
+# - json (for data persistence)
+# - os (for system operations)
+# - sys (for system-specific parameters)
+# - datetime (for timestamps)
+# - typing (for type hints)
+# - enum (for enumerations)
+# - uuid (for unique identifiers)
